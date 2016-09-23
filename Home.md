@@ -8,7 +8,7 @@ The goal of this project is to automatize some activities from the project manag
 * Google Drive integration to store the documentation of the project.
 * Automatic file generation in Google Drive for each Icescrum History.
 * Imputation of hours and resources
-* Metrics to assess project management
+* [Metrics](metrics) to assess project management
 
 ## Technology
 * Python
